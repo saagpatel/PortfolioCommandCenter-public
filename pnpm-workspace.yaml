@@ -3,3 +3,5 @@
 # `pnpm install` / `pnpm dev` don't bail on ERR_PNPM_IGNORED_BUILDS.
 allowBuilds:
   esbuild: true
+overrides:
+  undici: ^7.28.0
